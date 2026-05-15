@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Gloria_Hallelujah, Rock_Salt  } from "next/font/google";
+import { Gloria_Hallelujah, Rock_Salt, EB_Garamond  } from "next/font/google";
 import "./globals.css";
 
 const gloria = Gloria_Hallelujah({
